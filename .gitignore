@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Raw datasets are intentionally kept out of the public repository.
+creditcard.csv
+PS_20174392719_1491204439457_log.csv
+german.data
+german.data-numeric
+germandata/
+
+# Local documents and temporary Office files.
+*.xls
+~$*.docx
